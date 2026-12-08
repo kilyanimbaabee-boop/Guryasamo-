@@ -1,0 +1,6 @@
+{
+  "name": "GURYASAMO",
+  "description": "GURYASAMO — Complete Real Estate Management System for Somalia. Find Your Dream Property.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
